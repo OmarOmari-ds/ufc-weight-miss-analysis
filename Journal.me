@@ -1,0 +1,48 @@
+Log Events
+5/5/2026 - 5/6/2026
+First 2 days:
+
+Came Up with idea, outline, plan.
+
+5/11/2026 - 5/12/2026
+Task:
+Built an initial missed-weight dataset for the UFC weight-cut project.
+
+What I did:
+Started with BetMMA because it had a large missed-weight list, including fighter, opponent, date, weight class, weigh-in weight, and result. Manually entered 75 rows from most recent to oldest.
+
+Initial plan:
+Use BetMMA as the main source, then later test the data in Pandas. I used Google Sheets because it was easier to read, edit, and later export as CSV.
+
+Columns used:
+fighter
+opponent
+date
+weight_class_lbs
+weigh_in_weight
+miss_amount
+result_for_weight_missed_fighter
+source_url
+
+Issues found:
+BetMMA weights were not always reliable.
+Some BetMMA weights differed from MMAJunkie and Tapology.
+MMAJunkie also had some strange-looking weight values, so it was not perfect for row-level verification.
+Tapology looked more accurate for weights and matched video checks better.
+BetMMA also included at least one non-UFC fight, a Cage Warriors fight, even though the site and my project is UFC only.
+
+Decision:
+BetMMA should not be treated as the final dataset.
+BetMMA can be used as a lead source to find possible missed-weight fighters.
+Tapology should be used to build the clean dataset.
+Only rows with promotion = UFC should be included.
+
+New plan:
+Create a new clean Tapology-based dataset.
+Use BetMMA only as a reference/lead source.
+Verify promotion before adding rows.
+Use Tapology for official row details and weigh-in weight.
+Shorten the clean analysis dataset to 30 high-quality verified rows instead of 75 questionable rows.
+
+Lesson:
+Manual data collection is slow and painful, but it helped reveal source quality problems early. The first hour was not wasted because it exposed that BetMMA is useful for discovery but not reliable enough as the final analysis source.
