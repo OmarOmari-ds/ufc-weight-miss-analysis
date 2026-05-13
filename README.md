@@ -27,7 +27,7 @@ This result does **not** prove that missing weight causes a fighter to lose. It 
 The dataset is manually collected and stored in:
 
 ```text
-ufc_weight_miss_raw - Sheet1.csv
+ufc_weight_miss_raw.csv
 ```
 
 Each row represents a UFC fighter who missed weight for a bout. The dataset includes columns such as:
@@ -75,8 +75,8 @@ The chart is included in the notebook and written report.
 
 ```text
 Code.ipynb                         # Jupyter Notebook used for the analysis
-ufc_weight_miss_raw - Sheet1.csv   # Manually collected dataset
-W_L Write Up.docx                  # Written report explaining the project
+ufc_weight_miss_raw.csv            # Manually collected dataset
+winloss_write_up.pdf               # Written report explaining the project
 README.md                          # Project overview and instructions
 ```
 
@@ -84,10 +84,10 @@ README.md                          # Project overview and instructions
 
 1. Download or clone the repository.
 2. Open `Code.ipynb` in Jupyter Notebook, JupyterLab, or Google Colab.
-3. Make sure `ufc_weight_miss_raw - Sheet1.csv` is in the same folder as the notebook.
+3. Make sure `ufc_weight_miss_raw.csv` is in the same folder as the notebook.
 4. Run the notebook cells from top to bottom.
 5. Review the win/loss counts, percentages, and bar chart.
-6. Open `W_L Write Up.docx` for the written explanation of the project.
+6. Open `winloss_write_up.pdf` for the written explanation of the project.
 
 ## Basic Requirements
 
